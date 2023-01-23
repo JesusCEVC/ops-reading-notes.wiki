@@ -1,8 +1,6 @@
 1. How is a hardware hack different than a software hack?
 
-     This attack was something graver than the software-based incidents the world has grown accustomed to seeing. 
-Hardware hacks are more difficult to pull off and potentially more devastating, promising the kind of long-term, 
-stealth access that spy agencies are willing to invest millions of dollars and many years to get.
+     Hardware hacks are more difficult to pull off and because they leave real traceable evidence behind with invoices and shipping details, they can be quite difficult to pull of. Hardware hacks are specifically targeted at actual pieces of a computer or something of the like. A tangible, real life, physical object. A software hack can be a virus, or malware, even sometimes as simple as getting a password or access to something that shouldn't be accessible.
 
 
 
@@ -13,8 +11,7 @@ This approach is favored by U.S. spy agencies, according to documents leaked by 
 
      The other method involves seeding changes from the very beginning. 
 Still, to actually accomplish a seeding attack would mean developing a deep understanding of a product’s design, 
-manipulating components at the factory, and ensuring that the doctored devices made it through the global logistics chain to the desired location—
-a feat akin to throwing a stick in the Yangtze River upstream from Shanghai and ensuring that it washes ashore in Seattle.
+manipulating components at the factory, and ensuring that the doctored devices made it through the global logistics chain to the desired location.
 
 
 
@@ -26,4 +23,5 @@ SuperMicro then (Unknowingly) delivered said sabatoged motherboards to datacente
 
 4. How were the investigators able to trace the chips back to the source?
 
+     "Boards have serial numbers that trace to specific factories. To track the corrupted chips to their source, U.S. intelligence agencies began following Supermicro’s serpentine supply chain in reverse, a person briefed on evidence gathered during the probe says.". Essentially, U.S. agents reverse engineered the trail and led themselves to the origins of the hardware attackers.
      
