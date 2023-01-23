@@ -18,4 +18,6 @@
 4. How were the investigators able to trace the chips back to the source?
 
      Essentially, U.S. agents reverse engineered the trail and led themselves to the origins of the hardware attackers by using serial codes and other details that would lead them to the developers of the chip.
+
+## Things I want to know more about
      
