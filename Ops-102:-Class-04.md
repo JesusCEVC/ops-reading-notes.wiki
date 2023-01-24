@@ -1,6 +1,6 @@
 # Ubuntu.
 
-## Ubuntu will be relevant to this upcoming since we will be using Linux as our OS. And, in knowing these steps in the process of installation and preference based choices we can determine our best courses of action once we reach the post-booting process.
+#### Ubuntu will be relevant to this upcoming since we will be using Linux as our OS. And, in knowing these steps in the process of installation and preference based choices we can determine our best courses of action once we reach the post-booting process.
 
 1. What is Ubuntu?
 
