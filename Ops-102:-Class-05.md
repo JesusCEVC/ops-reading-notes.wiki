@@ -14,4 +14,6 @@
 
 5. Explain what Linux is, using anything except English.
 
+## Things I want to learn more about
+
     - Linux es un sistema operativo gratuito y de código abierto para PC que permite mucha más libertad al usuario que macOS o Windows.
