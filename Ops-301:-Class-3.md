@@ -19,3 +19,6 @@
 - A place for externally facing systems, which could include public facing websites or other resources accessible by the internet.
 ### Cameras, ID card scanners, locked doors and biometrics are just a few examples of what type of security?
 - Traditional Physical Security.
+
+
+## Things I'd like to know more about
