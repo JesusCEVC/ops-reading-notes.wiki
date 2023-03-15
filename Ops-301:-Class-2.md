@@ -27,3 +27,6 @@
 - Port 3389, used to remotely visualize and access a device.
 ### Ping
 - There is no listed port for pinging, it uses ICMP to echo the information requested.
+
+
+## Things I'd like to know more about.
