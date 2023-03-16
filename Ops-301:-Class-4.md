@@ -3,7 +3,7 @@
 ### Which network mode in VirtualBox can be used to emulate unplugging the Ethernet cable from the network?
 - Not Attached
 ### Which network mode would be best if you wanted to run a server on a VM that could be fully accessible from your physical local area network?
-- NAT
+- Bridged
 ### What are the three options of promiscuous mode and what does each do?
 - Deny (By Default). Traffic not intended for the virtual network adapter is hidden.
 - Allow VMs. Traffic is hidden from the virtual network adapter except the traffic transmitted amongst other VMs.
