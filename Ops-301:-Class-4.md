@@ -9,7 +9,7 @@
 - Allow VMs. Traffic is hidden from the virtual network adapter except the traffic transmitted amongst other VMs.
 - Allow All. A no restrictions mode. The virtual network adapter sees all incoming and outgoing traffic.
 ### What is Port Forwarding?
-- Port forwarding means intercepting traffic meant for the IP address and port specifically in an instance. It also means, redirecting said traffic to another IP address and/or port
+- Port forwarding means intercepting traffic meant for the appropriate IP address and port. It also means, redirecting said traffic to another IP address and/or port
 
 
 ## Things I'd like to know more about
