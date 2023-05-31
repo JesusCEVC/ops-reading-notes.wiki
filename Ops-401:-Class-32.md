@@ -19,4 +19,4 @@
 - When analyzing a new malware sample, the initial step would be static analysis by examining the code structure of said malware without running it. Thus, gaining insight as to its characteristics. For example, identifying suspicious functions, obfuscation, and indicators of compromise, resulting in an understanding of its behavior and potential risks before further analysis.
 
 
-##
+## Things I'd like to know more about
